@@ -1,0 +1,18 @@
+통과 | 설계만, 숫자 없음 | design-only
+     범위 안 미해결=True
+막힘 | 설계만을 완성으로 | complete
+     미해결이 남았는데 완성이라고 부름
+통과 | 완성, 미해결 없음 | complete
+     범위 안 미해결=False
+막힘 | 숫자와 미해결, 숫자 없음 | numbers-with-open-items
+     숫자와 미해결이라면서 숫자 또는 미해결 표시가 없음
+통과 | 숫자와 미해결, 숫자 1개 | numbers-with-open-items
+     범위 안 미해결=True
+막힘 | 숫자 있으나 미해결 표시 없음 | numbers-with-open-items
+     숫자와 미해결이라면서 숫자 또는 미해결 표시가 없음
+통과 | 일부 미해결 | partly-unresolved
+     범위 안 미해결=True
+막힘 | 새 상태 말 만들기 | almost-done
+     모르는 상태 말
+막힘 | fx_date 칸 빠짐 | design-only
+     빠진 칸 fx_date

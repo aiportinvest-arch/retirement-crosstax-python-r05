@@ -1,0 +1,25 @@
+상태: unresolved-card / 범위 안 미해결: True
+숫자 목록 길이: 0
+
+[칸 12개 가운데 '미해결' 또는 '못 찾음'이 적힌 칸]
+  - domestic_law
+  - fx_date
+  - unresolved
+
+[unresolved 칸의 쟁점]
+  1. 한국에서 401(k)·IRA 인출의 소득 분류(연금/기타/이자·배당) —
+  2. 일시금의 조약 적용
+  3. Roth 의 한국 과세
+  4. 외화 연금 원화 환산일
+
+[미국 규칙 파일 2026-10-13]
+  비거주 외국인 원천징수: 0.3 §871(a)(1), §1441(a)
+  조기 인출 추가세: 0.1 (59.5세 전)
+  RMD 개시 나이: 73(1951~1959생), 75(1960년 이후생)
+  Roth: §408A(d)
+
+[한국 규칙 파일] 사적연금: 수령자 거주지국만 (제23조①)
+  C15        numbers-with-open-items
+  C17_card3  unresolved-card
+  card8      unresolved-card
+  C11        design-only

@@ -1,0 +1,16 @@
+[카드 | 상태 | 범위 안 미해결 | 숫자 줄 수]
+  C10        numbers-with-open-items  True   3
+  C11        design-only              True   0
+  C12        partly-unresolved        True   0
+  C15        numbers-with-open-items  True   1
+  C17_card3  unresolved-card          True   0
+  card2_ext  partly-unresolved        True   0
+  card4      numbers-with-open-items  True   1
+  card7_ext  partly-unresolved        True   0
+  card8      unresolved-card          True   0
+상태별: complete=0, numbers-with-open-items=3, partly-unresolved=3, unresolved-card=2, design-only=1
+C11 미해결 칸 앞부분: 세후 추가 계산은 9권 봉인 결과를 고치지 않고 '새 실험'으로만 —…
+  완성으로 바꾸기: assert 에 막힘
+  숫자 없이 숫자 상태: assert 에 막힘
+화면 자료 카드 상태: 숫자 완성·쟁점 남음=3, 설계만=1, 일부 미해결=3, 미해결 카드=2
+화면 카드 수: 9 | 엔진 카드 수: 9
