@@ -31,7 +31,7 @@ def sale_tax(kind, gain, other_fin, other):
 
 
 def main():
-    other = 56.25e6                           # 총급여 7,000만의 과세표준(가상 가구)
+    other = 55.25e6                           # 총급여 7,000만의 과세표준(가상 가구)
     kinds = ("kr_eq", "kr_eq_etf", "kr_fund_us", "us_direct")
     for other_fin in (0.0, 15e6, 30e6):
         row = "  ".join(f"{k} {sale_tax(k, 10e6, other_fin, other) / 1e4:>4,.0f}만" for k in kinds)
